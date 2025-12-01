@@ -1,8 +1,8 @@
 # HyperFlow-SHM
 # HyperFlow-SHM
 
-🚀 **通过共享内存实现零延迟视频流传输**
-🚀 **Zero-Latency Video Streaming via Shared Memory**
+🚀 **超低延迟大数据量多媒体流传输**
+🚀 **Ultra-Low Latency High-Volume Multimedia Streaming**
 
 [![GitHub stars](https://img.shields.io/github/stars/ewanqian/HyperFlow-SHM?style=social)](https://github.com/ewanqian/HyperFlow-SHM/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/ewanqian/HyperFlow-SHM?style=social)](https://github.com/ewanqian/HyperFlow-SHM/network/members)
@@ -14,6 +14,20 @@
 ## Elevator Pitch
 受够了本地NDI的延迟？HyperFlow-SHM使用GStreamer共享内存技术，在进程间传输无压缩视频，几乎实现零延迟。就像复制文件一样，但适用于实时视频。
 Tired of NDI lag on localhost? HyperFlow-SHM uses GStreamer Shared Memory to transmit uncompressed video between processes with virtually ZERO latency. Like copying a file, but for live video.
+
+**作为感知引擎的媒体传输单元，支持多种设备间的媒体流传输**
+**As a media transmission unit for perceptual engines, supporting media streaming between multiple devices**
+
+## 关于VPE
+## About VPE
+
+VPE (Virtura Perceptual Engine) 是一套针对空间计算时代的工程与设计规范。HyperFlow-SHM作为VPE感知引擎的核心组件，是沉浸式信号系统 (Immersive Signal System) 的重要组成部分，旨在指导团队从“艺术创作”迈向“工业级生产”。
+
+VPE (Virtura Perceptual Engine) is a set of engineering and design specifications for the spatial computing era. HyperFlow-SHM, as a core component of the VPE perceptual engine, is an important part of the Immersive Signal System, guiding teams from "artistic creation" to "industrial-grade production."
+
+我们不再设计界面 (Interface)，我们设计本能 (Instinct)。当屏幕消失，世界向你敞开，文本不再是用来阅读的，而是用于生成世界的 DNA。
+
+We no longer design interfaces; we design instincts. When screens disappear and the world opens up to you, text is no longer for reading, but for generating the DNA of the world.
 
 ## 功能特性
 ## Features
@@ -30,6 +44,12 @@ Tired of NDI lag on localhost? HyperFlow-SHM uses GStreamer Shared Memory to tra
 - **🔌 Multiple Sources**: Support for test patterns, cameras, and desktop capture
 - **🔄 自动重连**：管道故障时自动重连
 - **🔄 Auto Reconnect**: Automatic reconnection on pipeline failure
+- **🔊 音频传输支持（即将推出）**
+- **🔊 Audio Transmission Support (Coming Soon)**
+- **🌐 跨设备串流支持**
+- **🌐 Cross-Device Streaming Support**
+- **🤖 实时AI信号传输潜力**
+- **🤖 Real-time AI Signal Transmission Potential**
 
 ## 前提条件（Windows）
 ## Prerequisites (Windows)
@@ -208,6 +228,34 @@ ShmSrc -> Caps -> VideoConvert -> AutoVideoSink
 - **Interactive Media Art**: Real-time video processing pipelines
 - **游戏直播**：低延迟捕获和显示
 - **Game Streaming**: Low-latency capture and display
+- **舞台表演**：多设备间实时视频流传输
+- **Stage Performances**: Real-time video streaming between multiple devices
+- **音乐现场**：VJ与音乐同步的低延迟视频传输
+- **Music Live**: Low-latency video streaming synchronized with music
+- **沉浸式大空间**：多投影、多设备协同
+- **Immersive Large Spaces**: Multi-projection, multi-device collaboration
+- **交互装置**：实时视频流反馈
+- **Interactive Installations**: Real-time video stream feedback
+- **头盔到屏幕**：VR头盔到显示器的实时传输
+- **Helmet to Screen**: Real-time transmission from VR helmet to display
+- **屏幕到头盔**：显示器到VR头盔的实时传输
+- **Screen to Helmet**: Real-time transmission from display to VR helmet
+- **多设备串流**：多设备间的双向视频流传输
+- **Multi-device Streaming**: Bidirectional video streaming between multiple devices
+- **Apple Vision Pro适配**：基于GStreamer的跨平台特性
+- **Apple Vision Pro Adaptation**: Based on GStreamer's cross-platform features
+
+## 技术合理性论证
+## Technical Rationality Argument
+
+### 跨设备支持
+HyperFlow-SHM基于GStreamer的跨平台特性，能够在不同操作系统和设备间实现高效的视频流传输。GStreamer作为成熟的多媒体框架，支持Windows、macOS、Linux等多种平台，为跨设备支持提供了坚实的技术基础。
+
+### Apple Vision Pro适配
+基于macOS/iOS的GStreamer支持，HyperFlow-SHM可以轻松适配Apple Vision Pro，实现从传统设备到空间计算设备的无缝视频流传输，为沉浸式体验提供低延迟的媒体传输解决方案。
+
+### AI信号传输
+HyperFlow-SHM的低延迟架构使其非常适合实时AI信号传输。在空间计算时代，AI生成的实时信号需要快速传输和处理，HyperFlow-SHM的零延迟特性能够满足这一需求，为AI/Agent集成提供可靠的传输基础。
 
 ## 故障排除
 ## Troubleshooting
@@ -257,6 +305,14 @@ ShmSrc -> Caps -> VideoConvert -> AutoVideoSink
 - [ ] Configuration file support
 - [ ] 多流支持
 - [ ] Multiple stream support
+- [ ] 网络传输扩展（跨设备、跨网络）
+- [ ] Network transmission extension (cross-device, cross-network)
+- [ ] Apple Vision Pro适配
+- [ ] Apple Vision Pro adaptation
+- [ ] VR/AR设备支持
+- [ ] VR/AR device support
+- [ ] AI/Agent集成
+- [ ] AI/Agent integration
 
 ## 贡献
 ## Contributing
@@ -278,10 +334,12 @@ MIT License
 - PyQt5 for the GUI toolkit
 - 感谢所有贡献者和用户
 - All contributors and users
+- VPE (Virtura Perceptual Engine) 团队的理念指导
+- The conceptual guidance from the VPE (Virtura Perceptual Engine) team
 
 ---
 
 ## GitHub标签
 ## GitHub Tags
 
-`gstreamer` `video-streaming` `shared-memory` `zero-latency` `python` `pyqt5` `windows` `multimedia` `realtime` `vj` `virtual-production`
+`gstreamer` `video-streaming` `shared-memory` `zero-latency` `python` `pyqt5` `windows` `multimedia` `realtime` `vj` `virtual-production` `spatial-computing` `perceptual-engine` `ai-signaling` `apple-vision-pro`
