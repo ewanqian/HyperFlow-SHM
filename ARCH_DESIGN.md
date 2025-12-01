@@ -1,7 +1,7 @@
-# HyperPipe-SHM 架构设计文档
+# HyperFlow-SHM 架构设计文档
 
 ## 项目概述
-HyperPipe-SHM 是一个基于 GStreamer 和共享内存（Shared Memory）技术的高性能视频传输工具，旨在解决 NDI 在本地传输时的延迟与卡顿问题。
+HyperFlow-SHM 是一个基于 GStreamer 和共享内存（Shared Memory）技术的高性能视频传输工具，旨在解决 NDI 在本地传输时的延迟与卡顿问题。
 
 ## 核心原理
 
@@ -57,7 +57,7 @@ flowchart TD
 ## 项目结构
 
 ```
-HyperPipe-SHM/
+HyperFlow-SHM/
 ├── src/
 │   ├── sender.py       # 模拟发送端 (Headless)
 │   ├── receiver.py     # GUI 接收端
@@ -67,7 +67,8 @@ HyperPipe-SHM/
 │   └── env_doctor.py   # 环境诊断脚本
 ├── requirements.txt    # Python 依赖
 ├── README.md           # 项目说明文档
-└── ARCH_DESIGN.md      # 架构设计文档
+├── ARCH_DESIGN.md      # 架构设计文档
+└── AUDIO_SUPPORT.md    # 音频支持说明
 ```
 
 ## 核心组件设计

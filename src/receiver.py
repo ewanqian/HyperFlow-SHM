@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-HyperPipe-SHM 接收端 (GUI)
+HyperFlow-SHM 接收端 (GUI)
 """
 
 import sys

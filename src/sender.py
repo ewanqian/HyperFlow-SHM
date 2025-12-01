@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-HyperPipe-SHM 发送端
+HyperFlow-SHM 发送端
 """
 
 import argparse

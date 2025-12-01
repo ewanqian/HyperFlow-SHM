@@ -1,13 +1,19 @@
-# HyperPipe-SHM
-# HyperPipe-SHM
+# HyperFlow-SHM
+# HyperFlow-SHM
 
 🚀 **通过共享内存实现零延迟视频流传输**
 🚀 **Zero-Latency Video Streaming via Shared Memory**
 
+[![GitHub stars](https://img.shields.io/github/stars/ewanqian/HyperFlow-SHM?style=social)](https://github.com/ewanqian/HyperFlow-SHM/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/ewanqian/HyperFlow-SHM?style=social)](https://github.com/ewanqian/HyperFlow-SHM/network/members)
+[![GitHub license](https://img.shields.io/github/license/ewanqian/HyperFlow-SHM)](https://github.com/ewanqian/HyperFlow-SHM/blob/master/LICENSE)
+[![Python version](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/)
+[![GStreamer version](https://img.shields.io/badge/gstreamer-1.22%2B-green)](https://gstreamer.freedesktop.org/)
+
 ## 项目简介
 ## Elevator Pitch
-受够了本地NDI的延迟？HyperPipe-SHM使用GStreamer共享内存技术，在进程间传输无压缩视频，几乎实现零延迟。就像复制文件一样，但适用于实时视频。
-Tired of NDI lag on localhost? HyperPipe-SHM uses GStreamer Shared Memory to transmit uncompressed video between processes with virtually ZERO latency. Like copying a file, but for live video.
+受够了本地NDI的延迟？HyperFlow-SHM使用GStreamer共享内存技术，在进程间传输无压缩视频，几乎实现零延迟。就像复制文件一样，但适用于实时视频。
+Tired of NDI lag on localhost? HyperFlow-SHM uses GStreamer Shared Memory to transmit uncompressed video between processes with virtually ZERO latency. Like copying a file, but for live video.
 
 ## 功能特性
 ## Features
@@ -129,7 +135,7 @@ python src/sender.py [OPTIONS]
 ## Project Structure
 
 ```
-HyperPipe-SHM/
+HyperFlow-SHM/
 ├── src/
 │   ├── sender.py       # 视频发送端（无头）
 │   ├── receiver.py     # GUI视频接收器
@@ -139,8 +145,9 @@ HyperPipe-SHM/
 │   └── env_doctor.py   # 环境诊断工具
 ├── requirements.txt    # Python依赖
 ├── README.md           # 本文档
-└── ARCH_DESIGN.md      # 架构设计文档
-HyperPipe-SHM/
+├── ARCH_DESIGN.md      # 架构设计文档
+└── AUDIO_SUPPORT.md    # 音频支持说明
+HyperFlow-SHM/
 ├── src/
 │   ├── sender.py       # Video sender (Headless)
 │   ├── receiver.py     # GUI video receiver
@@ -150,7 +157,8 @@ HyperPipe-SHM/
 │   └── env_doctor.py   # Environment diagnostic tool
 ├── requirements.txt    # Python dependencies
 ├── README.md           # This file
-└── ARCH_DESIGN.md      # Architecture design document
+├── ARCH_DESIGN.md      # Architecture design document
+└── AUDIO_SUPPORT.md    # Audio support documentation
 ```
 
 ## 核心技术
@@ -159,14 +167,14 @@ HyperPipe-SHM/
 ### 共享内存（SHM） vs NDI
 ### Shared Memory (SHM) vs NDI
 
-| 特性 | HyperPipe-SHM | NDI |
+| 特性 | HyperFlow-SHM | NDI |
 |---------|---------------|-----|
 | 延迟 | ~1ms | ~50-100ms |
 | CPU使用率 | 低 | 高 |
 | 带宽 | 无 | 高 |
 | 压缩 | 无（无损） | 有损/无损 |
 | 网络依赖 | 否 | 是 |
-| Feature | HyperPipe-SHM | NDI |
+| Feature | HyperFlow-SHM | NDI |
 |---------|---------------|-----|
 | Latency | ~1ms | ~50-100ms |
 | CPU Usage | Low | High |
@@ -236,11 +244,11 @@ ShmSrc -> Caps -> VideoConvert -> AutoVideoSink
 - 使用`env_doctor.py`诊断环境问题
 - Use `env_doctor.py` to diagnose environment issues
 
-##  roadmap
+## 路线图
 ## Roadmap
 
-- [ ] 支持音频传输
-- [ ] Support for audio transmission
+- [ ] 音频传输支持
+- [ ] Audio transmission support
 - [ ] Spout/Syphon桥接
 - [ ] Spout/Syphon bridge
 - [ ] Linux/macOS兼容性
@@ -270,3 +278,10 @@ MIT License
 - PyQt5 for the GUI toolkit
 - 感谢所有贡献者和用户
 - All contributors and users
+
+---
+
+## GitHub标签
+## GitHub Tags
+
+`gstreamer` `video-streaming` `shared-memory` `zero-latency` `python` `pyqt5` `windows` `multimedia` `realtime` `vj` `virtual-production`
